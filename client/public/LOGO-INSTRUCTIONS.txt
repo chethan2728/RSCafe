@@ -1,0 +1,5 @@
+Place your cafe logo image here as:
+logo-rs-cafe.jpg
+
+The admin dashboard reads this path:
+/logo-rs-cafe.jpg
